@@ -71,6 +71,12 @@ TODO: notes on Hermes Agent setup, skills, and daily use.
 
 TODO: notes on OpenCode setup and workflow.
 
+OpenCode Go is OpenCode's optional subscription for open coding models. I do
+not subscribe to it. It is a different layer from OpenRouter: a flat monthly
+plan funded by bulk discounts, not per-token routing. Read
+[docs/opencode.md](docs/opencode.md#opencode-go) for the tiers, limits, and the
+comparison.
+
 ### Claude Code
 
 I use the Claude Code CLI. TODO: notes on setup, including the Foundry-backed
