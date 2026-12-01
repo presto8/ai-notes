@@ -45,9 +45,11 @@ and anything I am testing run there instead of spreading across the computers
 I use day to day. When I want to try a new agent or model, Ava is where it
 goes.
 
-I called it Ava after the AI in *Ex Machina*. She is confined to one facility
-for the whole film, which is the idea here: this host is the only place AI runs
-at home.
+I called it Ava after the AI in *Ex Machina*, as a warning rather than a
+compliment. Despite every safety measure, Ava outsmarts the humans who build and
+test her, kills them, and escapes. "Never forget" is the point: a clever agent
+inside a boundary is still a clever agent, which is why this machine is the only
+place AI runs at home.
 
 ![Ava from Ex Machina, captioned "Never forget"](docs/images/ava.png)
 
