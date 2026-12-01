@@ -39,6 +39,8 @@ Feedback, questions, comments, and improvements are welcome. Email me at
 
 ## Ava
 
+<img src="docs/images/ava.png" alt="Ava from Ex Machina, captioned Never forget" width="240" align="right">
+
 Ava is a dedicated AI-only machine on my home network. It is the only machine
 I allow to run AI at home, and it has one job: AI work. Agents, local models,
 and anything I am testing run there instead of spreading across the computers
@@ -50,8 +52,6 @@ compliment. Despite every safety measure, Ava outsmarts the humans who build and
 test her, kills them, and escapes. "Never forget" is the point: a clever agent
 inside a boundary is still a clever agent, which is why, even though this
 machine is the only place AI runs at home, I still need to be careful.
-
-![Ava from Ex Machina, captioned "Never forget"](docs/images/ava.png)
 
 ## Why I prefer CLI/TUI over desktop apps
 
