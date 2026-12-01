@@ -48,8 +48,8 @@ goes.
 I called it Ava after the AI in *Ex Machina*, as a warning rather than a
 compliment. Despite every safety measure, Ava outsmarts the humans who build and
 test her, kills them, and escapes. "Never forget" is the point: a clever agent
-inside a boundary is still a clever agent, which is why this machine is the only
-place AI runs at home.
+inside a boundary is still a clever agent, which is why, even though this
+machine is the only place AI runs at home, I still need to be careful.
 
 ![Ava from Ex Machina, captioned "Never forget"](docs/images/ava.png)
 
