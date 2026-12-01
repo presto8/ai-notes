@@ -45,6 +45,10 @@ and anything I am testing run there instead of spreading across the computers
 I use day to day. When I want to try a new agent or model, Ava is where it
 goes.
 
+The name is from *Ex Machina*.
+
+![Ava from Ex Machina, captioned "Never forget"](docs/images/ava.png)
+
 ## Why I prefer CLI/TUI over desktop apps
 
 I use terminal and TUI (text user interface, a full-screen program you control
