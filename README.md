@@ -47,6 +47,9 @@ and anything I am testing run there instead of spreading across the computers
 I use day to day. When I want to try a new agent or model, Ava is where it
 goes.
 
+When I need to work on files, I copy them to Ava and the work runs locally
+there.
+
 I called it Ava after the AI in *Ex Machina*, as a warning rather than a
 compliment. Despite every safety measure, Ava outsmarts the humans who build and
 test her, kills them, and escapes. "Never forget" is the point: a clever agent
