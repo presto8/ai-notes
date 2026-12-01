@@ -15,6 +15,7 @@ Feedback, questions, comments, and improvements are welcome. Email me at
 
 ## Contents
 
+- [Ava](#ava)
 - [Why I prefer CLI/TUI over desktop apps](#why-i-prefer-clitui-over-desktop-apps)
 - [cmux as my AI agent terminal](#cmux-as-my-ai-agent-terminal)
 - [Chat versus IDE versus agentic](#chat-versus-ide-versus-agentic)
@@ -35,6 +36,14 @@ Feedback, questions, comments, and improvements are welcome. Email me at
 - [Canary tokens](#canary-tokens)
 - [Currently investigating](#currently-investigating)
 - [Todo](#todo)
+
+## Ava
+
+Ava is a dedicated AI-only machine on my home network. It is the only machine
+I allow to run AI at home, and it has one job: AI work. Agents, local models,
+and anything I am testing run there instead of spreading across the computers
+I use day to day. When I want to try a new agent or model, Ava is where it
+goes.
 
 ## Why I prefer CLI/TUI over desktop apps
 
