@@ -45,7 +45,9 @@ and anything I am testing run there instead of spreading across the computers
 I use day to day. When I want to try a new agent or model, Ava is where it
 goes.
 
-The name is from *Ex Machina*.
+I called it Ava after the AI in *Ex Machina*. She is confined to one facility
+for the whole film, which is the idea here: this host is the only place AI runs
+at home.
 
 ![Ava from Ex Machina, captioned "Never forget"](docs/images/ava.png)
 
