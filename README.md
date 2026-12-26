@@ -28,6 +28,7 @@ Feedback, questions, comments, and improvements are welcome. Email me at
 - [Skills I use](#skills-i-use)
 - [gptel in Emacs](#gptel-in-emacs)
 - [Routers](#routers)
+- [Magpie](#magpie)
 - [OpenRouter](#openrouter)
 - [Neovim with Copilot](#neovim-with-copilot)
 - [GUI](#gui)
@@ -272,6 +273,22 @@ I have explored:
   for open coding models, with an API at
   `https://opencode.ai/inference/go` that other harnesses (Claude Code, Codex,
   Hermes) can use. Read the notes under [Agents I use](#agents-i-use).
+
+## Magpie
+
+[Magpie](https://github.com/yetone/magpie) is a local model gateway and agent
+model manager that I run on Ava. It puts my Command Code plan, GHCP, Ollama,
+and four local Colibri endpoints behind one OpenAI-compatible gateway
+at `127.0.0.1:3425`, and it writes each agent's model choice into that agent's
+own configuration. I use it to switch models in one place instead of editing
+OpenCode, Pi, Goose, and Hermes separately. Read
+[docs/magpie.md](docs/magpie.md) for the service, providers, agents, routing
+groups, and the companion Command Code proxy that gptel uses.
+
+OpenCode, Pi, Goose, and Hermes Agent all point at Magpie and default to
+`commandcode-plan/deepseek/deepseek-v4.1-flash`. Claude Code stays on its own
+Claude Opus configuration. The gateway does not listen on the network, so
+agents reach it only when they run on Ava.
 
 ## OpenRouter
 
