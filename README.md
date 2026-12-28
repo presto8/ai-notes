@@ -22,8 +22,10 @@ Feedback, questions, comments, and improvements are welcome. Email me at
 - [Agents I use](#agents-i-use)
   - [Hermes](#hermes)
   - [OpenCode](#opencode)
-  - [Claude Code](#claude-code)
-  - [Codex](#codex)
+  - [Proprietary](#proprietary)
+    - [Claude Code](#claude-code)
+    - [Codex](#codex)
+    - [Antigravity](#antigravity)
 - [skills.sh and npx skills](#skillssh-and-npx-skills)
 - [Skills I use](#skills-i-use)
 - [gptel in Emacs](#gptel-in-emacs)
@@ -112,8 +114,8 @@ because every step up in autonomy costs control and needs more review.
 
 ## Agents I use
 
-Short notes on how each agent CLI fits into the workflow above. I run all of
-them inside cmux panes each day.
+Short notes on how each agent CLI fits into the workflow above. I mostly use
+the open agents below inside cmux panes each day.
 
 ### Hermes
 
@@ -129,15 +131,24 @@ plan funded by bulk discounts, not per-token routing. Read
 [docs/opencode.md](docs/opencode.md#opencode-go) for the tiers, limits, and the
 comparison.
 
-### Claude Code
+### Proprietary
 
-I use the Claude Code CLI. TODO: notes on setup, including the Foundry-backed
-BYOK (bring your own key) configuration I use at work instead of a standard
-claude.ai account.
+I use the proprietary agents below from time to time, but most of my day to
+day work goes through the open agents above.
 
-### Codex
+#### Claude Code
 
-I use the Codex CLI. TODO: notes on setup and workflow.
+I use the Claude Code CLI from time to time. TODO: notes on setup, including
+the Foundry-backed BYOK (bring your own key) configuration I use at work
+instead of a standard claude.ai account.
+
+#### Codex
+
+I use the Codex CLI from time to time. TODO: notes on setup and workflow.
+
+#### Antigravity
+
+I use Antigravity from time to time. TODO: notes on setup and workflow.
 
 ## skills.sh and npx skills
 
