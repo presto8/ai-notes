@@ -23,9 +23,6 @@ Feedback, questions, comments, and improvements are welcome. Email me at
   - [Hermes](#hermes)
   - [OpenCode](#opencode)
   - [Proprietary](#proprietary)
-    - [Claude Code](#claude-code)
-    - [Codex](#codex)
-    - [Antigravity](#antigravity)
 - [skills.sh and npx skills](#skillssh-and-npx-skills)
 - [Skills I use](#skills-i-use)
 - [gptel in Emacs](#gptel-in-emacs)
@@ -133,22 +130,8 @@ comparison.
 
 ### Proprietary
 
-I use the proprietary agents below from time to time, but most of my day to
-day work goes through the open agents above.
-
-#### Claude Code
-
-I use the Claude Code CLI from time to time. TODO: notes on setup, including
-the Foundry-backed BYOK (bring your own key) configuration I use at work
-instead of a standard claude.ai account.
-
-#### Codex
-
-I use the Codex CLI from time to time. TODO: notes on setup and workflow.
-
-#### Antigravity
-
-I use Antigravity from time to time. TODO: notes on setup and workflow.
+I use Claude Code, Codex, and Antigravity from time to time, but most of my
+day to day work goes through the open agents above.
 
 ## skills.sh and npx skills
 
